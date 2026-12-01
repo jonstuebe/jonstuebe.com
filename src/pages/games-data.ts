@@ -1,8 +1,12 @@
 import chainIcon from "@/assets/games/chain.png";
+import allAboardIcon from "@/assets/games/all-aboard.png";
 import closecallIcon from "@/assets/games/closecall.png";
 import dessertDropIcon from "@/assets/games/dessert-drop.png";
+import farkleIcon from "@/assets/games/farkle.png";
 import originIcon from "@/assets/games/origin.png";
 import plotlineIcon from "@/assets/games/plotline.png";
+import shrinkDownIcon from "@/assets/games/shrink-down.png";
+import stackUpIcon from "@/assets/games/stack-up.png";
 import sudokuIcon from "@/assets/games/sudoku.png";
 import timestackIcon from "@/assets/games/timestack.png";
 import trashIcon from "@/assets/games/trash.svg";
@@ -79,5 +83,29 @@ export const GAMES: Game[] = [
     name: "Dessert Drop",
     href: "https://dessert-drop.jonstuebe.com/",
     icon: dessertDropIcon,
+  },
+  {
+    id: "shrink-down",
+    name: "Shrink Down",
+    href: "https://shrink-down.jonstuebe.com/",
+    icon: shrinkDownIcon,
+  },
+  {
+    id: "all-aboard",
+    name: "All Aboard",
+    href: "https://all-aboard.jonstuebe.com/",
+    icon: allAboardIcon,
+  },
+  {
+    id: "farkle",
+    name: "Farkle",
+    href: "https://farkle.jonstuebe.com/",
+    icon: farkleIcon,
+  },
+  {
+    id: "stack-up",
+    name: "Stack Up",
+    href: "https://stack-up.jonstuebe.com/",
+    icon: stackUpIcon,
   },
 ];

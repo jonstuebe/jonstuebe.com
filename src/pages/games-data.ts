@@ -7,6 +7,7 @@ import originIcon from "@/assets/games/origin.png";
 import plotlineIcon from "@/assets/games/plotline.png";
 import shrinkDownIcon from "@/assets/games/shrink-down.png";
 import stackUpIcon from "@/assets/games/stack-up.png";
+import stowawayIcon from "@/assets/games/stowaway.png";
 import sudokuIcon from "@/assets/games/sudoku.png";
 import timestackIcon from "@/assets/games/timestack.png";
 import trashIcon from "@/assets/games/trash.svg";
@@ -114,5 +115,11 @@ export const GAMES: Game[] = [
     name: "Tumble",
     href: "https://tumble.jonstuebe.com/",
     icon: tumbleIcon,
+  },
+  {
+    id: "stowaway",
+    name: "Stowaway",
+    href: "https://stowaway.jonstuebe.com/",
+    icon: stowawayIcon,
   },
 ];

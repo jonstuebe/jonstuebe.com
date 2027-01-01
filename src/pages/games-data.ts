@@ -1,5 +1,6 @@
 import chainIcon from "@/assets/games/chain.png";
 import allAboardIcon from "@/assets/games/all-aboard.png";
+import buttonupIcon from "@/assets/games/buttonup.png";
 import closecallIcon from "@/assets/games/closecall.png";
 import dessertDropIcon from "@/assets/games/dessert-drop.png";
 import farkleIcon from "@/assets/games/farkle.png";
@@ -128,5 +129,11 @@ export const GAMES: Game[] = [
     name: "Hopsprout",
     href: "https://hopsprout.jonstuebe.com/",
     icon: hopsproutIcon,
+  },
+  {
+    id: "buttonup",
+    name: "Button Up",
+    href: "https://buttonup.jonstuebe.com/",
+    icon: buttonupIcon,
   },
 ];

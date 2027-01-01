@@ -11,6 +11,7 @@ import sudokuIcon from "@/assets/games/sudoku.png";
 import timestackIcon from "@/assets/games/timestack.png";
 import trashIcon from "@/assets/games/trash.svg";
 import triviaIcon from "@/assets/games/trivia.png";
+import tumbleIcon from "@/assets/games/tumble.png";
 import wordwheelIcon from "@/assets/games/wordwheel.png";
 
 export type Game = {
@@ -107,5 +108,11 @@ export const GAMES: Game[] = [
     name: "Stack Up",
     href: "https://stack-up.jonstuebe.com/",
     icon: stackUpIcon,
+  },
+  {
+    id: "tumble",
+    name: "Tumble",
+    href: "https://tumble.jonstuebe.com/",
+    icon: tumbleIcon,
   },
 ];

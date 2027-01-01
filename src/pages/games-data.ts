@@ -3,6 +3,7 @@ import allAboardIcon from "@/assets/games/all-aboard.png";
 import closecallIcon from "@/assets/games/closecall.png";
 import dessertDropIcon from "@/assets/games/dessert-drop.png";
 import farkleIcon from "@/assets/games/farkle.png";
+import hopsproutIcon from "@/assets/games/hopsprout.svg";
 import originIcon from "@/assets/games/origin.png";
 import plotlineIcon from "@/assets/games/plotline.png";
 import shrinkDownIcon from "@/assets/games/shrink-down.png";
@@ -121,5 +122,11 @@ export const GAMES: Game[] = [
     name: "Stowaway",
     href: "https://stowaway.jonstuebe.com/",
     icon: stowawayIcon,
+  },
+  {
+    id: "hopsprout",
+    name: "Hopsprout",
+    href: "https://hopsprout.jonstuebe.com/",
+    icon: hopsproutIcon,
   },
 ];
